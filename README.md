@@ -1,2 +1,3 @@
 # myfirstproject
-this is my first project/repo
+this is my first project or repo
+Author- Amith Angadi
